@@ -2,9 +2,9 @@
 
 **Turn raw data into business intelligence — right in your browser.**
 
-**App:** https://bi.aibihub.app/ 
+**App:** https://bi.aibihub.app
 
-**Publisher:** AI BI Hub: https://aibihub.app/
+**Publisher:** AI BI Hub: https://aibihub.app
 
 <img width="1920" height="973" alt="Business Intelligence Hub" src="https://github.com/user-attachments/assets/5be37a47-36c0-4720-816b-303ca5b7326f" />
 
